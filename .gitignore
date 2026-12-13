@@ -1,0 +1,14 @@
+# Nerve: ignore local agent state, but keep shared skills
+.nerve/*
+!.nerve/skills/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors & OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
